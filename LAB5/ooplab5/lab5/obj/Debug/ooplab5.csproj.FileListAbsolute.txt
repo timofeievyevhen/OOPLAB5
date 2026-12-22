@@ -1,0 +1,8 @@
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\bin\Debug\FiguresMove.exe
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\bin\Debug\FiguresMove.pdb
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\obj\Debug\ooplab5.csproj.AssemblyReference.cache
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\obj\Debug\ooplab5.Form1.resources
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\obj\Debug\ooplab5.csproj.GenerateResource.cache
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\obj\Debug\ooplab5.csproj.CoreCompileInputs.cache
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\obj\Debug\FiguresMove.exe
+C:\Users\Женя\Desktop\Новая папка (7)\FiguresMove\FiguresMove\obj\Debug\FiguresMove.pdb
